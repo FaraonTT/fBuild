@@ -10,7 +10,7 @@ fun parseColor(hex: String): Color {
     val clean = hex.trim().removePrefix("#")
     return try {
         when (clean.length) {
-            6 -> Color(0xFF000000 or clean.toLong(16).toInt())
+            6 -> Color(0xFF000000L or clean.toLong(16))
             8 -> Color(clean.toLong(16))
             else -> Color(0xFF6750A4)
         }
