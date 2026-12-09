@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.fbuild.builder"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.fbuild.builder"
